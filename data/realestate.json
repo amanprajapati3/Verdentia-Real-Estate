@@ -1,0 +1,439 @@
+{
+  "VerdantiaEstates": {
+    "templateComponents": ["template-1"],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "EstateBrand1": {
+            "name": "Verdantia Estates",
+            "tagline": "Luxury Residences",
+            "logo": {
+              "src": "/logo.png",
+              "alt": "Verdantia Estates"
+            },
+            "logoWhite": {
+              "src": "/logo.png",
+              "alt": "Verdantia Estates"
+            },
+            "siteTitle": "Verdantia Estates | Architectural Living Redefined",
+            "siteDescription": "Private villas and sky residences crafted for timeless distinction."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "EstateHeader1": {
+            "logo": {
+              "src": "/logo.png",
+              "alt": "Verdantia Estates"
+            },
+            "navItems": [
+              { "id": "1", "label": "Home", "href": "#home" },
+              { "id": "2", "label": "About Us", "href": "#about" },
+              { "id": "3", "label": "Properties", "href": "#properties" },
+              { "id": "4", "label": "Gallery", "href": "#gallery" },
+              { "id": "5", "label": "Testimonial", "href": "#testimonials" },
+              { "id": "6", "label": "Contact Us", "href": "#contact" }
+            ]
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "EstateBanner1": {
+            "eyebrow": "Private Residences",
+            "bgImage": {
+              "src": "/img1.webp",
+              "alt": "Modern luxury home with glass walls and pool at dusk"
+            },
+            "title": "Architectural\nLiving Redefined",
+            "description": "Private villas and sky residences crafted for timeless distinction.",
+            "ctaLabel": "Explore Residences",
+            "ctaHref": "#properties"
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "EstateAbout1": {
+            "badge": "About Us",
+            "title": "Architectural Vision",
+            "description": "Our luxury residences are designed to elevate the keenest spirits. Through thoughtful architecture, meticulous craftsmanship and an unwavering commitment to detail, we create enduring homes that harmonize with their natural surroundings.",
+            "points": [
+              {
+                "id": "1",
+                "icon": "LuBuilding2",
+                "title": "Thoughtful Design"
+              },
+              { "id": "2", "icon": "LuLeaf", "title": "Natural Harmony" },
+              { "id": "3", "icon": "LuGem", "title": "Fine Craftsmanship" },
+              { "id": "4", "icon": "LuShieldCheck", "title": "Private Living" }
+            ],
+            "image": {
+              "src": "/img2.webp",
+              "alt": "Modern white and glass architecture against a blue sky"
+            }
+          }
+        }
+      },
+      "Properties": {
+        "variants": {
+          "EstateProperties1": {
+            "badge": "Properties",
+            "title": "Signature Residences",
+            "description": "Discover a curated collection of private villas and sky residences, each defined by considered architecture, exceptional comfort, and lasting value.",
+            "properties": [
+              {
+                "id": "1",
+                "title": "The Aurelia Sky Villa",
+                "subtitle": "Private Residence",
+                "href": "#contact",
+                "image": {
+                  "src": "/img3.webp",
+                  "alt": "The Aurelia Sky Villa exterior"
+                }
+              },
+              {
+                "id": "2",
+                "title": "Villa Serenata",
+                "subtitle": "Private Residence",
+                "href": "#contact",
+                "image": {
+                  "src": "/img4.webp",
+                  "alt": "Villa Serenata lit up at dusk"
+                }
+              },
+              {
+                "id": "3",
+                "title": "Mirage Glass Pavilion",
+                "subtitle": "Glass Pavilion",
+                "href": "#contact",
+                "image": {
+                  "src": "/img5.webp",
+                  "alt": "Bedroom with floor-to-ceiling glass and city view"
+                }
+              },
+              {
+                "id": "4",
+                "title": "Solstice Ridge House",
+                "subtitle": "Contemporary Estate",
+                "href": "#contact",
+                "image": {
+                  "src": "/img6.webp",
+                  "alt": "Living room with panoramic windows"
+                }
+              },
+              {
+                "id": "5",
+                "title": "Celeste Penthouse",
+                "subtitle": "Luxury Penthouse",
+                "href": "#contact",
+                "image": {
+                  "src": "/img7.webp",
+                  "alt": "Penthouse bedroom with skyline view"
+                }
+              },
+              {
+                "id": "6",
+                "title": "Horizon Cliff Estate",
+                "subtitle": "Signature Villa",
+                "href": "#contact",
+                "image": {
+                  "src": "/img8.webp",
+                  "alt": "Cliffside estate with pool at night"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "EstateGallery1": {
+            "badge": "Gallery",
+            "title": "Curated Gallery",
+            "description": "Explore the details that make each residence distinct, from welcoming living spaces to thoughtful amenities and sweeping views.",
+            "items": [
+              {
+                "id": "1",
+                "title": "Skyline Living Room",
+                "image": {
+                  "src": "/img9.webp",
+                  "alt": "Bright living room with a skyline view"
+                }
+              },
+              {
+                "id": "2",
+                "title": "Indoor Thermal Spa",
+                "image": {
+                  "src": "/img10.webp",
+                  "alt": "Indoor thermal spa with wood ceiling"
+                }
+              },
+              {
+                "id": "3",
+                "title": "Infinity Sky Deck",
+                "image": {
+                  "src": "/banner.webp",
+                  "alt": "Infinity sky deck with loungers at sunset"
+                }
+              },
+              {
+                "id": "4",
+                "title": "Scenic Private Lounge",
+                "image": {
+                  "src": "/img6.webp",
+                  "alt": "Private lounge with a scenic view"
+                }
+              },
+              {
+                "id": "5",
+                "title": "Panoramic Suite",
+                "image": {
+                  "src": "/img5.webp",
+                  "alt": "Suite with panoramic windows"
+                }
+              },
+              {
+                "id": "6",
+                "title": "Panoramic Suite",
+                "image": {
+                  "src": "/img6.webp",
+                  "alt": "Suite with panoramic windows"
+                }
+              },
+              {
+                "id": "7",
+                "title": "Panoramic Suite",
+                "image": {
+                  "src": "/img9.webp",
+                  "alt": "Suite with panoramic windows"
+                }
+              },
+              {
+                "id": "8",
+                "title": "Panoramic Suite",
+                "image": {
+                  "src": "/img8.webp",
+                  "alt": "Suite with panoramic windows"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "Stats": {
+        "variants": {
+          "EstateStats1": {
+            "badge": "Stats",
+            "title": "Our Track Record",
+            "stats": [
+              { "id": "1", "value": "25+", "label": "Years of Excellence" },
+              { "id": "2", "value": "$1.8B+", "label": "Properties Sold" },
+              { "id": "3", "value": "140+", "label": "Luxury Estates" },
+              { "id": "4", "value": "98%", "label": "Client Satisfaction" }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "EstateTestimonial1": {
+            "badge": "Testimonial",
+            "title": "Client Stories",
+            "description": "Hear from residents about the thoughtful design, craftsmanship, and personal service that shaped their home-buying journey.",
+            "testimonials": [
+              {
+                "id": "1",
+                "quote": "Exceptional craftsmanship, thoughtful design, and a required home that was exceeded every expectation.",
+                "name": "Julian Vance",
+                "role": "Homeowner",
+                "photo": "/people/testimonial-1.webp",
+                "rating": 5
+              },
+              {
+                "id": "2",
+                "quote": "The entire experience was seamless. Every detail reflected exceptional quality and thoughtful planning.",
+                "name": "Olivia Bennett",
+                "role": "Homeowner",
+                "photo": "/people/testimonial-2.webp",
+                "rating": 5
+              },
+              {
+                "id": "3",
+                "quote": "Beautiful design, remarkable attention to detail, and a team that made everything effortless.",
+                "name": "Alexander Reed",
+                "role": "Homeowner",
+                "photo": "/people/testimonial-3.webp",
+                "rating": 5
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "EstateContact1": {
+            "badge": "Contact Us",
+            "title": "Schedule a Consultation",
+            "description": "We invite you to experience a lifestyle of unrivaled luxury and design. Submit an inquiry to begin your journey with our team.",
+            "contactDetails": [
+              {
+                "id": "1",
+                "icon": "LuPhone",
+                "title": "Call Us",
+                "value": "+1 0000 0000",
+                "href": "tel:+10000000000"
+              },
+              {
+                "id": "2",
+                "icon": "LuMail",
+                "title": "Email Us",
+                "value": "abc@gmail.com",
+                "href": "mailto:abc@gmail.com"
+              },
+              {
+                "id": "3",
+                "icon": "LuMapPin",
+                "title": "Visit Us",
+                "value": "1234 Palm Avenue, Los Angeles, CA 90028, USA"
+              }
+            ],
+            "placeholders": {
+              "name": "Full Name",
+              "phone": "Phone Number",
+              "email": "Email Address",
+              "propertyType": "Property Type",
+              "budgetRange": "Budget Range",
+              "timeline": "Buying Timeline",
+              "location": "Preferred Location",
+              "message": "Your Message"
+            },
+            "propertyTypes": [
+              "Private Villa",
+              "Penthouse",
+              "Estate Home",
+              "Investment Property",
+              "Other"
+            ],
+            "buttonLabel": "Send Message"
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "EstateFooter1": {
+            "logo": {
+              "src": "/logo.png",
+              "alt": "Verdantia Estates"
+            },
+            "description": "Thoughtfully designed residences, crafted for inspired living. Discover refined homes, timeless architecture, and personal service shaped around the way you want to live.",
+            "columns": [
+              {
+                "id": "1",
+                "title": "Quick Links",
+                "links": [
+                  { "id": "1", "label": "Home", "href": "#home" },
+                  { "id": "2", "label": "About Us", "href": "#about" },
+                  { "id": "3", "label": "Properties", "href": "#properties" },
+                  { "id": "4", "label": "Gallery", "href": "#gallery" },
+                  {
+                    "id": "5",
+                    "label": "Testimonial",
+                    "href": "#testimonials"
+                  },
+                  { "id": "6", "label": "Contact", "href": "#contact" }
+                ]
+              },
+              {
+                "id": "2",
+                "title": "Properties",
+                "links": [
+                  {
+                    "id": "1",
+                    "label": "The Aurelia Sky Villa",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "2",
+                    "label": "Villa Serenata",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "3",
+                    "label": "Mirage Glass Pavilion",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "4",
+                    "label": "Solstice Ridge House",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "5",
+                    "label": "Celeste Penthouse",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "6",
+                    "label": "Horizon Cliff Estate",
+                    "href": "#properties"
+                  }
+                ]
+              }
+            ],
+            "contactTitle": "Contact Us",
+            "contacts": [
+              {
+                "id": "1",
+                "label": "Phone",
+                "icon": "LuPhone",
+                "lines": ["+1 0000 00000"],
+                "href": "tel:+1 0000 00000"
+              },
+              {
+                "id": "2",
+                "label": "Email",
+                "icon": "LuMail",
+                "lines": ["abc@gmail.com"],
+                "href": "mailto:hello@verdantiaestates.com"
+              },
+              {
+                "id": "3",
+                "label": "Address",
+                "icon": "LuMapPin",
+                "lines": [
+                  "1000 Wilshire Boulevard, Suite 1200",
+                  "Los Angeles, CA 90017, USA"
+                ]
+              }
+            ],
+            "socials": [
+              {
+                "id": "1",
+                "label": "Facebook",
+                "icon": "FaFacebookF",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "id": "2",
+                "label": "LinkedIn",
+                "icon": "FaLinkedinIn",
+                "href": "https://www.linkedin.com/"
+              },
+              {
+                "id": "3",
+                "label": "Instagram",
+                "icon": "FaInstagram",
+                "href": "https://www.instagram.com/"
+              }
+            ],
+            "copyright": "© 2026 Verdantia Estates. All rights reserved. Powered by ",
+            "label": "Lestow",
+            "href": "www.lestow.com"
+          }
+        }
+      }
+    }
+  }
+}
