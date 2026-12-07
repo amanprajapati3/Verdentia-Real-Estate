@@ -28,7 +28,7 @@ export default function Banner({
       <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#0A1330]/90 via-[#0A1330]/35 to-transparent lg:bg-gradient-to-r lg:from-[#0A1330]/65 lg:via-[#0A1330]/25 lg:to-transparent" />
 
       <div
-        className={`mx-auto flex w-full max-w-[1300px] px-5 pb-12 pt-24 sm:px-8 lg:justify-start lg:px-12 lg:py-24 ${contentClassName}`}
+        className={`mx-auto flex w-full max-w-[1300px] xl:max-w-[1500px] px-5 pb-12 pt-24 sm:px-8 lg:justify-start lg:px-12 lg:py-24 ${contentClassName}`}
       >
         <div className="w-full max-w-md lg:w-[44%] lg:max-w-none">
           <ScrollReveal direction="left" delay={100} duration={900}>

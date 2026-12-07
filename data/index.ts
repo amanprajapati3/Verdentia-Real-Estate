@@ -21,6 +21,7 @@ export type EstatePropertiesData = typeof sec.Properties.variants.EstateProperti
 export type EstateGalleryData = typeof sec.Gallery.variants.EstateGallery1;
 export type EstateStatsData = typeof sec.Stats.variants.EstateStats1;
 export type EstateTestimonialData = typeof sec.Testimonial.variants.EstateTestimonial1;
+export type EstateFaqData = typeof sec.Faq.variants.EstateFaq1;
 export type EstateContactData = typeof sec.Contact.variants.EstateContact1;
 export type EstateFooterData = typeof sec.Footer.variants.EstateFooter1;
 
@@ -33,6 +34,7 @@ export const site = {
   gallery: sec.Gallery.variants.EstateGallery1,
   stats: sec.Stats.variants.EstateStats1,
   testimonial: sec.Testimonial.variants.EstateTestimonial1,
+  faq: sec.Faq.variants.EstateFaq1,
   contact: sec.Contact.variants.EstateContact1,
   footer: sec.Footer.variants.EstateFooter1,
 };

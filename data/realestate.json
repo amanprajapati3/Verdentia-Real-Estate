@@ -1,6 +1,8 @@
 {
   "VerdantiaEstates": {
-    "templateComponents": ["template-1"],
+    "templateComponents": [
+      "template-1"
+    ],
     "sections": {
       "Brand": {
         "variants": {
@@ -28,12 +30,41 @@
               "alt": "Verdantia Estates"
             },
             "navItems": [
-              { "id": "1", "label": "Home", "href": "#home" },
-              { "id": "2", "label": "About Us", "href": "#about" },
-              { "id": "3", "label": "Properties", "href": "#properties" },
-              { "id": "4", "label": "Gallery", "href": "#gallery" },
-              { "id": "5", "label": "Testimonial", "href": "#testimonials" },
-              { "id": "6", "label": "Contact Us", "href": "#contact" }
+              {
+                "id": "1",
+                "label": "Home",
+                "href": "#home"
+              },
+              {
+                "id": "2",
+                "label": "About Us",
+                "href": "#about"
+              },
+              {
+                "id": "3",
+                "label": "Properties",
+                "href": "#properties"
+              },
+              {
+                "id": "4",
+                "label": "Gallery",
+                "href": "#gallery"
+              },
+              {
+                "id": "5",
+                "label": "Testimonial",
+                "href": "#testimonials"
+              },
+              {
+                 "id": "6",
+                 "label": "Faq",
+                 "href": "#faq"
+              },
+              {
+                "id": "7",
+                "label": "Contact Us",
+                "href": "#contact"
+              }
             ]
           }
         }
@@ -65,9 +96,21 @@
                 "icon": "LuBuilding2",
                 "title": "Thoughtful Design"
               },
-              { "id": "2", "icon": "LuLeaf", "title": "Natural Harmony" },
-              { "id": "3", "icon": "LuGem", "title": "Fine Craftsmanship" },
-              { "id": "4", "icon": "LuShieldCheck", "title": "Private Living" }
+              {
+                "id": "2",
+                "icon": "LuLeaf",
+                "title": "Natural Harmony"
+              },
+              {
+                "id": "3",
+                "icon": "LuGem",
+                "title": "Fine Craftsmanship"
+              },
+              {
+                "id": "4",
+                "icon": "LuShieldCheck",
+                "title": "Private Living"
+              }
             ],
             "image": {
               "src": "/img2.webp",
@@ -228,10 +271,26 @@
             "badge": "Stats",
             "title": "Our Track Record",
             "stats": [
-              { "id": "1", "value": "25+", "label": "Years of Excellence" },
-              { "id": "2", "value": "$1.8B+", "label": "Properties Sold" },
-              { "id": "3", "value": "140+", "label": "Luxury Estates" },
-              { "id": "4", "value": "98%", "label": "Client Satisfaction" }
+              {
+                "id": "1",
+                "value": "25+",
+                "label": "Years of Excellence"
+              },
+              {
+                "id": "2",
+                "value": "$1.8B+",
+                "label": "Properties Sold"
+              },
+              {
+                "id": "3",
+                "value": "140+",
+                "label": "Luxury Estates"
+              },
+              {
+                "id": "4",
+                "value": "98%",
+                "label": "Client Satisfaction"
+              }
             ]
           }
         }
@@ -333,16 +392,36 @@
                 "id": "1",
                 "title": "Quick Links",
                 "links": [
-                  { "id": "1", "label": "Home", "href": "#home" },
-                  { "id": "2", "label": "About Us", "href": "#about" },
-                  { "id": "3", "label": "Properties", "href": "#properties" },
-                  { "id": "4", "label": "Gallery", "href": "#gallery" },
+                  {
+                    "id": "1",
+                    "label": "Home",
+                    "href": "#home"
+                  },
+                  {
+                    "id": "2",
+                    "label": "About Us",
+                    "href": "#about"
+                  },
+                  {
+                    "id": "3",
+                    "label": "Properties",
+                    "href": "#properties"
+                  },
+                  {
+                    "id": "4",
+                    "label": "Gallery",
+                    "href": "#gallery"
+                  },
                   {
                     "id": "5",
                     "label": "Testimonial",
                     "href": "#testimonials"
                   },
-                  { "id": "6", "label": "Contact", "href": "#contact" }
+                  {
+                    "id": "6",
+                    "label": "Contact",
+                    "href": "#contact"
+                  }
                 ]
               },
               {
@@ -388,14 +467,18 @@
                 "id": "1",
                 "label": "Phone",
                 "icon": "LuPhone",
-                "lines": ["+1 0000 00000"],
+                "lines": [
+                  "+1 0000 00000"
+                ],
                 "href": "tel:+1 0000 00000"
               },
               {
                 "id": "2",
                 "label": "Email",
                 "icon": "LuMail",
-                "lines": ["abc@gmail.com"],
+                "lines": [
+                  "abc@gmail.com"
+                ],
                 "href": "mailto:hello@verdantiaestates.com"
               },
               {
@@ -431,6 +514,61 @@
             "copyright": "© 2026 Verdantia Estates. All rights reserved. Powered by ",
             "label": "Lestow",
             "href": "www.lestow.com"
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "EstateFaq1": {
+            "badge": "FAQ",
+            "title": "Frequently Asked Questions",
+            "description": "Find clear answers to common questions about our properties, process, and services.",
+            "image": {
+              "src": "/img9.webp",
+              "alt": "Luxury home interior"
+            },
+            "items": [
+              {
+                "id": "1",
+                "question": "What types of properties do you offer?",
+                "answer": "We offer a curated selection of premium residences, including modern villas, luxury apartments, and family homes in prime locations."
+              },
+              {
+                "id": "2",
+                "question": "How can I schedule a property visit?",
+                "answer": "You can schedule a visit through our contact form or by calling our team directly. We will arrange a convenient time for a private tour."
+              },
+              {
+                "id": "3",
+                "question": "Do you assist with home financing options?",
+                "answer": "Yes, we connect clients with trusted financing partners and guide you through available mortgage and payment options."
+              },
+              {
+                "id": "4",
+                "question": "Are your properties ready to move in?",
+                "answer": "We offer both ready-to-move-in homes and under-construction properties, so you can choose what fits your timeline."
+              },
+              {
+                "id": "5",
+                "question": "What makes Verdantia Estates different?",
+                "answer": "We focus on thoughtful design, quality craftsmanship, and a personalized buying experience from first visit to handover."
+              },
+              {
+                "id": "6",
+                "question": "Can I customize features in my new home?",
+                "answer": "For select properties, customization options are available. Our team will walk you through finishes, layouts, and upgrade choices."
+              },
+              {
+                "id": "7",
+                "question": "Do you provide after-sales support?",
+                "answer": "Absolutely. Our relationship does not end at handover. We provide dedicated after-sales support to ensure a smooth transition."
+              },
+              {
+                "id": "8",
+                "question": "Which locations do you currently serve?",
+                "answer": "We currently serve prime neighborhoods across the city and surrounding areas, with new developments added regularly."
+              }
+            ]
           }
         }
       }

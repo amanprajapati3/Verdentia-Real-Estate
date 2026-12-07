@@ -32,7 +32,7 @@ export default function About({
       <div className="absolute bottom-0 right-0 hidden h-[72%] w-20 bg-[#F6F2E8] sm:block lg:w-28 xl:w-40" />
 
       <div
-        className={`relative mx-auto grid max-w-[1300px] gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:gap-10 lg:px-12 ${contentClassName}`}
+        className={`relative mx-auto grid max-w-[1300px] xl:max-w-[1500px] gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:gap-10 lg:px-12 ${contentClassName}`}
       >
         {/* Text */}
         <div className="pb-0 lg:self-center lg:pb-8">

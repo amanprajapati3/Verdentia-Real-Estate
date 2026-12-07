@@ -229,7 +229,7 @@ export default function Gallery({
         </ScrollReveal>
       </div>
 
-      <div className={`mx-auto mt-8 max-w-[1200px] ${contentClassName}`}>
+      <div className={`mx-auto mt-8 max-w-[1200px]  ${contentClassName}`}>
 
         {/* Mobile and Tablet Slider */}
         <div className="lg:hidden">

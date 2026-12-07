@@ -98,7 +98,7 @@ export default function Navbar({
         className={`sticky top-0 z-50 border-b border-white/5 bg-[#0A1330]/95 backdrop-blur ${className}`}
       >
         <div
-          className={`mx-auto flex h-16 max-w-[1300px] items-center justify-between gap-6 px-5 sm:px-8 md:h-24 lg:px-12 ${contentClassName}`}
+          className={`mx-auto flex h-16 max-w-[1300px] xl:max-w-[1500px] items-center justify-between gap-6 px-5 sm:px-8 md:h-24 lg:px-12 ${contentClassName}`}
         >
           <a
             href={navItems[0]?.href ?? "#"}

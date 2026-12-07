@@ -38,7 +38,7 @@ export default function Footer({
   return (
     <footer className={`bg-[#0A1330] text-white ${className}`}>
       <div
-        className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
+        className={`mx-auto max-w-[1300px] xl:max-w-[1500px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
       >
         <div className="border-t border-white/10 py-12">
           <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-[1.1fr_1fr_1fr] sm:gap-x-5 lg:grid-cols-[1.3fr_1fr_1.2fr_1.4fr] lg:gap-x-8">

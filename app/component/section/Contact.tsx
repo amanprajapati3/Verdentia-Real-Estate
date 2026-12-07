@@ -62,7 +62,7 @@ export default function Contact({
       className={`overflow-hidden bg-[#0A1330] py-14 sm:py-16 lg:py-20 ${className}`}
     >
       <div
-        className={`mx-auto grid max-w-[1300px] gap-10 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-12 ${contentClassName}`}
+        className={`mx-auto grid max-w-[1300px] xl:max-w-[1500px] gap-10 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-12 ${contentClassName}`}
       >
         {/* Text */}
         <div>

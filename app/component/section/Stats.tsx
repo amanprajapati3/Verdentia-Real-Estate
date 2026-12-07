@@ -35,7 +35,7 @@ export default function Stats({
     <section
       ref={ref}
       id="stats"
-      className={`bg-gradient-to-b from-[#F6F4EE] to-[#f8f4e3] pb-8 md:pb-12${className}`}
+      className={`bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] pb-8 md:pb-12${className}`}
     >
       <div
         className={`mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}
