@@ -26,7 +26,7 @@ export default function About({
   return (
     <section
       id="about"
-      className={`relative overflow-hidden bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] pt-10 sm:pt-12 lg:pt-10 ${className}`}
+      className={`relative overflow-hidden bg-[#F6F2E8] pt-10 sm:pt-12 lg:pt-10 ${className}`}
     >
       {/* Cream block peeking out behind the image on the right edge */}
       <div className="absolute bottom-0 right-0 hidden h-[72%] w-20 bg-[#F6F2E8] sm:block lg:w-28 xl:w-40" />

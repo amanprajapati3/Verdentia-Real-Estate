@@ -73,7 +73,7 @@ export default function Testimonial({
   return (
     <section
       id="testimonials"
-      className={`bg-gradient-to-b from-[#faf9f5] to-[#FBFAF6] pb-8 md:pb-12 ${className}`}
+      className={`bg-[#F6F2E8] pb-8 md:pb-12 ${className}`}
     >
       <div className={`mx-auto max-w-[900px] px-5 text-center sm:px-8 ${contentClassName}`}>
         <ScrollReveal>

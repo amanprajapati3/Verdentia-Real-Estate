@@ -60,7 +60,7 @@ export default function Contact({
   return (
     <section
       id="contact"
-      className={`overflow-hidden bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] py-14 sm:py-16 lg:py-20 ${className}`}
+      className={`overflow-hidden bg-[#F6F2E8] py-14 sm:py-16 lg:py-20 ${className}`}
     >
       <div
         className={`mx-auto grid max-w-[1300px] xl:max-w-[1500px] gap-10 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-12 ${contentClassName}`}

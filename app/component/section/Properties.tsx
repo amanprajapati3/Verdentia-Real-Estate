@@ -12,7 +12,7 @@ export default function Properties({
   return (
     <section
       id="properties"
-      className={`bg-gradient-to-b from-white via-[#FBFAF6] to-[#F6F4EE] py-8 md:py-12 ${className}`}
+      className={`bg-[#F6F2E8] py-8 md:py-12 ${className}`}
     >
       <div
         className={`mx-auto max-w-[1300px] px-5 sm:px-8 lg:px-12 ${contentClassName}`}

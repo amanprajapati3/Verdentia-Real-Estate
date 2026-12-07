@@ -211,7 +211,7 @@ export default function Gallery({
   return (
     <section
       id="gallery"
-      className={`bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] pb-8 md:pb-12 ${className}`}
+      className={`bg-[#F6F2E8] pb-8 md:pb-12 ${className}`}
     >
       <div className="text-center">
         <ScrollReveal>
