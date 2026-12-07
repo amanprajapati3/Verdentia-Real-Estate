@@ -26,7 +26,7 @@ export default function About({
   return (
     <section
       id="about"
-      className={`relative overflow-hidden bg-[#0A1330] pt-10 sm:pt-12 lg:pt-10 ${className}`}
+      className={`relative overflow-hidden bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] pt-10 sm:pt-12 lg:pt-10 ${className}`}
     >
       {/* Cream block peeking out behind the image on the right edge */}
       <div className="absolute bottom-0 right-0 hidden h-[72%] w-20 bg-[#F6F2E8] sm:block lg:w-28 xl:w-40" />
@@ -40,10 +40,10 @@ export default function About({
             <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#C6A15B]">
               {badge}
             </p>
-            <h2 className="mt-3 font-serif text-3xl font-normal leading-tight text-white sm:text-4xl lg:text-[2.6rem]">
+            <h2 className="mt-1 font-serif text-3xl font-normal leading-tight text-[#0A1330] sm:text-4xl lg:text-[2.6rem]">
               {title}
             </h2>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-white/80 sm:text-[15px]">
+            <p className="mt-3 max-w-md text-sm leading-relaxed text-[#0A1330]/70 sm:text-[15px]">
               {description}
             </p>
           </ScrollReveal>
@@ -56,12 +56,12 @@ export default function About({
                   direction="left"
                   delay={120 + i * 90}
                 >
-                  <div className="flex items-center gap-3">
+                  <div className="flex group items-center gap-3">
                     <Icon
                       aria-hidden="true"
-                      className="shrink-0 text-3xl text-[#C6A15B] sm:text-4xl"
+                      className="shrink-0 text-3xl group-hover:text-[#b18026] text-[#C6A15B] sm:text-4xl"
                     />
-                    <p className="font-serif text-sm leading-snug text-white sm:text-base">
+                    <p className="font-serif text-sm group-hover:text-[#0A1330] leading-snug text-[#0A1330]/70 sm:text-base">
                       {point.title}
                     </p>
                   </div>

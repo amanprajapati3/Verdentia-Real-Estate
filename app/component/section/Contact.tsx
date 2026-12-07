@@ -13,8 +13,9 @@ const contactIcons: Record<string, IconType> = {
 };
 
 const fieldClass =
-  "w-full rounded-md border border-white/15 bg-white/[0.06] px-4 py-3 text-sm outline-none transition-all duration-300 placeholder:text-white/50 hover:border-[#C6A15B]/50 focus:border-[#C6A15B] focus:bg-white/10 focus:ring-2 focus:ring-[#C6A15B]/30";
-const textFieldClass = `${fieldClass} text-white`;
+  "w-full rounded-md border border-[#c78f27] bg-[#c78f27]/[0.06] px-4 py-3 text-sm text-[#744f0a] outline-none transition-all duration-300 placeholder:text-[#744f0a]/60 hover:border-[#C6A15B]/50 focus:border-[#C6A15B] focus:bg-white/10 focus:ring-2 focus:ring-[#C6A15B]/30";
+
+const textFieldClass = `${fieldClass} text-[#744f0a]`;
 
 const emptyForm = {
   name: "",
@@ -59,7 +60,7 @@ export default function Contact({
   return (
     <section
       id="contact"
-      className={`overflow-hidden bg-[#0A1330] py-14 sm:py-16 lg:py-20 ${className}`}
+      className={`overflow-hidden bg-gradient-to-b from-[#F6F4EE] to-[#FBFAF6] py-14 sm:py-16 lg:py-20 ${className}`}
     >
       <div
         className={`mx-auto grid max-w-[1300px] xl:max-w-[1500px] gap-10 px-5 sm:px-8 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16 lg:px-12 ${contentClassName}`}
@@ -70,10 +71,10 @@ export default function Contact({
             <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#C6A15B]">
               {badge}
             </p>
-            <h2 className="mt-3 font-serif text-3xl font-normal leading-tight text-white sm:text-4xl lg:text-[2.6rem]">
+            <h2 className="mt-3 font-serif text-3xl font-normal leading-tight text-[#0A1330] sm:text-4xl lg:text-[2.6rem]">
               {title}
             </h2>
-            <p className="mt-5 max-w-md text-sm leading-relaxed text-white/80 sm:text-[15px]">
+            <p className="mt-5 max-w-md text-sm leading-relaxed text-[#0A1330] sm:text-[15px]">
               {description}
             </p>
           </ScrollReveal>
@@ -86,16 +87,16 @@ export default function Contact({
                     aria-hidden="true"
                     className="text-2xl text-[#C6A15B] transition-transform duration-300 group-hover:scale-110 sm:text-3xl"
                   />
-                  <span className="mt-3 block font-serif text-base text-[#C6A15B] transition-colors duration-300 group-hover:text-[#e0bd7d]">
+                  <span className="mt-3 block font-serif text-base text-[#0A1330] transition-colors duration-300 group-hover:text-[#c78f27]">
                     {detail.title}
                   </span>
-                  <span className="mt-1 block break-words text-sm leading-relaxed text-white/80">
+                  <span className="mt-1 block break-words text-sm leading-relaxed group-hover:text-[#c78f27] text-[#0A1330]">
                     {detail.value}
                   </span>
                 </>
               );
               const cardClassName =
-                "group block rounded-md border border-white/10 bg-white/[0.03] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#C6A15B]/60 hover:bg-white/[0.07] hover:shadow-lg";
+                "group block rounded-md border border-[#C6A15B]/30 bg-white/[0.03] p-4 transition-all duration-300 hover:-translate-y-1 hover:border-[#C6A15B]/60 hover:bg-white/[0.07] hover:shadow-lg";
 
               return (
                 <ScrollReveal
@@ -118,7 +119,7 @@ export default function Contact({
 
         {/* Form */}
         <ScrollReveal direction="right" duration={900}>
-          <form onSubmit={handleSubmit} className="space-y-3 lg:mt-6">
+          <form onSubmit={handleSubmit} className="space-y-3 lg:mt-12">
           <div className="grid gap-3 sm:grid-cols-2">
             <input
               type="text"
@@ -157,7 +158,7 @@ export default function Contact({
               value={form.propertyType}
               onChange={handleChange}
               aria-label={placeholders.propertyType}
-              className={`${fieldClass} ${form.propertyType ? "text-white" : "text-white/50"}`}
+              className={`${fieldClass} ${form.propertyType ? "text-[#744f0a]" : "text-[#744f0a]"}`}
             >
               <option value="" disabled className="bg-[#0A1330]">
                 {placeholders.propertyType}
