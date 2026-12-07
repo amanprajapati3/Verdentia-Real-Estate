@@ -1,8 +1,6 @@
 {
   "VerdantiaEstates": {
-    "templateComponents": [
-      "template-1"
-    ],
+    "templateComponents": ["template-1"],
     "sections": {
       "Brand": {
         "variants": {
@@ -56,9 +54,9 @@
                 "href": "#testimonials"
               },
               {
-                 "id": "6",
-                 "label": "Faq",
-                 "href": "#faq"
+                "id": "6",
+                "label": "Faq",
+                "href": "#faq"
               },
               {
                 "id": "7",
@@ -419,7 +417,12 @@
                   },
                   {
                     "id": "6",
-                    "label": "Contact",
+                    "label": "Faq",
+                    "href": "#faq"
+                  },
+                  {
+                    "id": "7",
+                    "label": "Contact Us",
                     "href": "#contact"
                   }
                 ]
@@ -467,18 +470,14 @@
                 "id": "1",
                 "label": "Phone",
                 "icon": "LuPhone",
-                "lines": [
-                  "+1 0000 00000"
-                ],
+                "lines": ["+1 0000 00000"],
                 "href": "tel:+1 0000 00000"
               },
               {
                 "id": "2",
                 "label": "Email",
                 "icon": "LuMail",
-                "lines": [
-                  "abc@gmail.com"
-                ],
+                "lines": ["abc@gmail.com"],
                 "href": "mailto:hello@verdantiaestates.com"
               },
               {
