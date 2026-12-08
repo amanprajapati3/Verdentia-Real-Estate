@@ -346,8 +346,8 @@
                 "id": "2",
                 "icon": "LuMail",
                 "title": "Email Us",
-                "value": "abc@gmail.com",
-                "href": "mailto:abc@gmail.com"
+                "value": "info@xyz.com",
+                "href": "mailto:info@xyz.com"
               },
               {
                 "id": "3",
@@ -477,8 +477,8 @@
                 "id": "2",
                 "label": "Email",
                 "icon": "LuMail",
-                "lines": ["abc@gmail.com"],
-                "href": "mailto:hello@verdantiaestates.com"
+                "lines": ["info@xyz.com"],
+                "href": "mailto:info@xyz.com"
               },
               {
                 "id": "3",
